@@ -10,7 +10,7 @@ def test_successful_login(page):
 
     landing_main_page.navigate()
     landing_main_page.open_auth_modal()
-    landing_main_page.login_with_email_code("tehnyaka@gmail.com", "12345")
+    landing_main_page.login_with_email_code("", "")
 
     expect(page).to_have_url("https://test.pstv.ru/profile")
 
